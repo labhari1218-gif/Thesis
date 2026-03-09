@@ -8,3 +8,21 @@ notes.txt
 glocal_settings.py
 Makefile
 *.pdf
+
+# Component 1 specific
+resources/
+cache/
+logs/
+*.db
+*.db-journal
+
+# HuggingFace model cache (large files)
+models/huggingface/
+*.bin
+*.safetensors
+
+# Local experiment/runtime artifacts
+runs/
+venv/
+.pytest_cache/
+tmp*/
